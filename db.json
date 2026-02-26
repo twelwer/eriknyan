@@ -1,0 +1,256 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "email": "test@mail.ru",
+            "password": "qwerty123",
+            "name": "Семён Петров"
+        }
+    ],
+    "orders": [
+        {
+            "id": 1,
+            "customer": "Алексеев Пётр",
+            "email": "alexeev@inbox.ru",
+            "product": "Ноутбук ASUS VivoBook",
+            "amount": 54990,
+            "status": "Завершён",
+            "date": "2026-01-03"
+        },
+        {
+            "id": 2,
+            "customer": "Белкина Ольга",
+            "email": "belkina@mail.ru",
+            "product": "Смартфон Xiaomi 14",
+            "amount": 42990,
+            "status": "Новый",
+            "date": "2026-01-05"
+        },
+        {
+            "id": 3,
+            "customer": "Власов Игорь",
+            "email": "vlasov@yandex.ru",
+            "product": "Наушники JBL Tune 770",
+            "amount": 6490,
+            "status": "В работе",
+            "date": "2026-01-08"
+        },
+        {
+            "id": 4,
+            "customer": "Горшкова Дарья",
+            "email": "gorshkova@gmail.com",
+            "product": "Планшет Samsung Galaxy Tab A9",
+            "amount": 21990,
+            "status": "Завершён",
+            "date": "2026-01-10"
+        },
+        {
+            "id": 5,
+            "customer": "Дроздов Антон",
+            "email": "drozdov@inbox.ru",
+            "product": "Клавиатура Logitech K380",
+            "amount": 3990,
+            "status": "Новый",
+            "date": "2026-01-12"
+        },
+        {
+            "id": 6,
+            "customer": "Ежова Кристина",
+            "email": "ezhova@mail.ru",
+            "product": "Монитор AOC 27G2",
+            "amount": 22490,
+            "status": "В работе",
+            "date": "2026-01-14"
+        },
+        {
+            "id": 7,
+            "customer": "Жуков Роман",
+            "email": "zhukov@yandex.ru",
+            "product": "Мышь Razer DeathAdder",
+            "amount": 4990,
+            "status": "Завершён",
+            "date": "2026-01-15"
+        },
+        {
+            "id": 8,
+            "customer": "Захарова Лиза",
+            "email": "zakharova@gmail.com",
+            "product": "Колонка Яндекс Станция Мини",
+            "amount": 7990,
+            "status": "Новый",
+            "date": "2026-01-17"
+        },
+        {
+            "id": 9,
+            "customer": "Ильин Вадим",
+            "email": "ilyin@inbox.ru",
+            "product": "Веб-камера Logitech C920",
+            "amount": 8490,
+            "status": "В работе",
+            "date": "2026-01-19"
+        },
+        {
+            "id": 10,
+            "customer": "Калинина Марина",
+            "email": "kalinina@mail.ru",
+            "product": "SSD Samsung 970 EVO 1TB",
+            "amount": 9990,
+            "status": "Завершён",
+            "date": "2026-01-20"
+        },
+        {
+            "id": 11,
+            "customer": "Лазарев Степан",
+            "email": "lazarev@yandex.ru",
+            "product": "Видеокарта RTX 4060",
+            "amount": 39990,
+            "status": "Новый",
+            "date": "2026-01-22"
+        },
+        {
+            "id": 12,
+            "customer": "Макарова Полина",
+            "email": "makarova@gmail.com",
+            "product": "Процессор Ryzen 5 7600",
+            "amount": 17990,
+            "status": "В работе",
+            "date": "2026-01-23"
+        },
+        {
+            "id": 13,
+            "customer": "Назаров Илья",
+            "email": "nazarov@inbox.ru",
+            "product": "Оперативная память Kingston 16Gb",
+            "amount": 4490,
+            "status": "Завершён",
+            "date": "2026-01-25"
+        },
+        {
+            "id": 14,
+            "customer": "Орлова Виктория",
+            "email": "orlova@mail.ru",
+            "product": "Блок питания Be Quiet 650W",
+            "amount": 8990,
+            "status": "Новый",
+            "date": "2026-01-27"
+        },
+        {
+            "id": 15,
+            "customer": "Павлов Артём",
+            "email": "pavlov@yandex.ru",
+            "product": "Корпус NZXT H510",
+            "amount": 7490,
+            "status": "В работе",
+            "date": "2026-01-28"
+        },
+        {
+            "id": 16,
+            "customer": "Романенко Софья",
+            "email": "romanenko@gmail.com",
+            "product": "Кулер Deepcool AK400",
+            "amount": 2990,
+            "status": "Завершён",
+            "date": "2026-01-30"
+        },
+        {
+            "id": 17,
+            "customer": "Самойлов Глеб",
+            "email": "samoylov@inbox.ru",
+            "product": "Материнская плата MSI B650",
+            "amount": 14990,
+            "status": "Новый",
+            "date": "2026-02-01"
+        },
+        {
+            "id": 18,
+            "customer": "Тарасова Алина",
+            "email": "tarasova@mail.ru",
+            "product": "Принтер Canon PIXMA",
+            "amount": 11990,
+            "status": "В работе",
+            "date": "2026-02-03"
+        },
+        {
+            "id": 19,
+            "customer": "Уваров Денис",
+            "email": "uvarov@yandex.ru",
+            "product": "Роутер TP-Link Archer AX55",
+            "amount": 5990,
+            "status": "Завершён",
+            "date": "2026-02-05"
+        },
+        {
+            "id": 20,
+            "customer": "Филатова Екатерина",
+            "email": "filatova@gmail.com",
+            "product": "Внешний HDD Seagate 2TB",
+            "amount": 6490,
+            "status": "Новый",
+            "date": "2026-02-07"
+        },
+        {
+            "id": 21,
+            "customer": "Харитонов Матвей",
+            "email": "kharitonov@inbox.ru",
+            "product": "Геймпад Xbox Series",
+            "amount": 5490,
+            "status": "В работе",
+            "date": "2026-02-08"
+        },
+        {
+            "id": 22,
+            "customer": "Цветкова Яна",
+            "email": "tsvetkova@mail.ru",
+            "product": "Микрофон Fifine K669",
+            "amount": 3490,
+            "status": "Завершён",
+            "date": "2026-02-10"
+        },
+        {
+            "id": 23,
+            "customer": "Чернов Владислав",
+            "email": "chernov@yandex.ru",
+            "product": "Коврик SteelSeries QcK",
+            "amount": 1990,
+            "status": "Новый",
+            "date": "2026-02-11"
+        }
+    ],
+    "stats": {
+        "totalOrders": 23,
+        "revenue": 384280,
+        "activeClients": 15,
+        "monthlyOrders": [
+            {
+                "month": "Сен",
+                "orders": 8,
+                "revenue": 45000
+            },
+            {
+                "month": "Окт",
+                "orders": 14,
+                "revenue": 72000
+            },
+            {
+                "month": "Ноя",
+                "orders": 10,
+                "revenue": 53000
+            },
+            {
+                "month": "Дек",
+                "orders": 19,
+                "revenue": 98000
+            },
+            {
+                "month": "Янв",
+                "orders": 16,
+                "revenue": 68000
+            },
+            {
+                "month": "Фев",
+                "orders": 23,
+                "revenue": 84000
+            }
+        ]
+    }
+}
